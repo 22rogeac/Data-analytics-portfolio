@@ -1,1 +1,19 @@
 SQL-Projects/README.md
+# SQL Projects
+
+This folder contains my SQL projects, demonstrating relational database querying, data manipulation, and analytical problem-solving.
+
+## Projects
+
+### 1. GameInc Database Analysis
+
+- **Objective:** Analyze sales activity and purchasing behavior using relational database queries.
+- **Tools:** SQL, DuckDB, Google Colab.
+- **Techniques:** Joins, aggregations, GROUP BY, COUNT DISTINCT, and subqueries.
+
+## Skills Demonstrated
+
+- Relational database querying
+- Data aggregation
+- Revenue calculations
+- Customer purchasing analysis
